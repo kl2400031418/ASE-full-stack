@@ -1,0 +1,145 @@
+Introduction to Git
+--------------------
+
+VCS --> virstion Control System
+-------------------------------
+
+here are 3 types of VCS
+
+1. Local VCS --> single Developer --> Git
+2. Centralaized VCS ---> RVCS --> multiple developers --> single server
+3. Distributed VCS --> multiple developers  --> multiple servers
+
+
+
+Distributed VCS
+---------------
+ - Combination of Local VCS + CVCS
+
+Local VCS --> Local Repository --> Git
+CVCS --> Virtual Repository --> GitHub
+
+
+DVCS Tasks
+-----------
+1. store project
+2. share project
+3. running environment
+4. deployment --> cloud
+5. collaboration as team
+6. CI/CD
+
+
+
+Introduction to Git
+--------------------
+- It is a one of the DVCS software tool
+
+Pre requirements
+----------------
+1. Git software installation --> Local VCS --> Source
+2. GitHub Account Creation --> CVCS --> Destination
+3. Configuration of git and GitHub
+
+Types of Transaction
+--------------------
+
+Thare are 2 types of transaction
+
+	Source to Destination ---> Git Push
+	Destination to Source --> fetch, merge, pull
+
+
+Git configuration
+------------------
+git --version 
+git config --list
+git config --global user.name "suneethabulla"
+git config --global user.email "suneethabulla@gmail.com"
+git config --list
+
+unconfigure git
+---------------
+git config --global --unset user.name
+git config --global --unset user.email
+
+
+Git Life Cycle
+---------------
+It gives complete infomation of Data transmission 
+
+It has 4 phases:
+
+1. Local Directory --> Source
+2. Staging Area
+3. Local Repository
+4. Remote Repository --> Destination
+
+
+Git Operations
+---------------
+	1. Push
+	2. Fetch
+	3. Merge
+	4. Pull
+	5. Reset
+	6. Revert
+	7. Branch
+	8. Clone
+	9. Fork
+
+1.Push Operation
+-----------------
+
+It is used to transfer the data from source to destination
+	
+	Local directory --> Remote Repository (GitHub Repo)
+
+Pre-requirement
+
+	1. Project Folder
+	2. Remote Repository
+	
+
+echo "# webapp" >> README.md
+echo "# webapp" >> index.html
+echo "# webapp" >> file.txt
+
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/sueethabulla/webapp.git
+git push -u origin main
+
+
+echo "# webapp" >> file1.txt
+git add .
+git commit -m "first commit"
+git push -u origin main
+
+
+
+2. Git Fetch and merge
+
+It is used to transfer the data from destination to source
+
+	git fetch origin
+	git merge origin
+
+
+3. Git pull
+
+it is combination of fetch and merge
+
+	git pull origin main
+
+4. git clone
+
+	it is used to download remote repo into local system
+
+	git clone repo-url
+
+5. git fork
+
+	it is used to download remote repo into remote repo
